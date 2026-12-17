@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>lunar_rover_gazebo</name>
+  <version>0.1.0</version>
+  <description>Lunar world, controllers and launch files for the lunar rover</description>
+  <maintainer email="user@example.com">harish</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>lunar_rover_description</exec_depend>
+  <exec_depend>lunar_rover_control</exec_depend>
+  <exec_depend>ros_gz_sim</exec_depend>
+  <exec_depend>ros_gz_bridge</exec_depend>
+  <exec_depend>gz_ros2_control</exec_depend>
+  <exec_depend>diff_drive_controller</exec_depend>
+  <exec_depend>joint_state_broadcaster</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>
